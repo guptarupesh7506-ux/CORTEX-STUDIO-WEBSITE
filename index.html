@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cortex Studio | Premium Digital Experiences</title>
+    <meta name="description" content="Cortex Studio creates strategic websites for businesses that want stronger trust, better positioning, and more qualified inquiries.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- GSAP & Lenis -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.34/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="loading">
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Cortex Studio">
+                <img src="images/logo.png" alt="Cortex Studio Logo" class="nav-logo" style="height: 55px; object-fit: contain; filter: invert(1);">
+                <span class="logo-text">Cortex Studio</span>
+            </a>
+            <a href="#contact" class="nav-link" data-hover="Inquire"><span>Inquire</span></a>
+        </div>
+    </nav>
+
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">
+                        <div class="line"><span class="word">Digital</span> <span class="word">experiences</span></div>
+                        <div class="line"><span class="word">designed</span> <span class="word">to</span> <span class="word">attract</span></div>
+                        <div class="line"><span class="word italic">premium clients.</span></div>
+                    </h1>
+                    <div class="hero-bottom">
+                        <p class="hero-subtitle fade-up">
+                            We build strategic digital assets that position your business as the definitive authority. Elevating trust, commanding attention, and generating high-value opportunities.
+                        </p>
+                        <a href="#work" class="hero-scroll fade-up">
+                            <span class="scroll-text">Selected Work</span>
+                            <div class="scroll-line"></div>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Case Studies Section -->
+            <section class="work" id="work">
+                
+                <!-- Project 01: Aurelia Interiors -->
+                <article class="case-study">
+                    <div class="case-study-content">
+                        <div class="case-info">
+                            <div class="case-meta fade-up">01 &mdash; Interior Design</div>
+                            <h2 class="case-title fade-up">Aurelia Interiors</h2>
+                            <div class="case-details fade-up">
+                                <div class="detail-block">
+                                    <h3>Challenge</h3>
+                                    <p>A luxury design firm needed a digital presence that matched the million-dollar caliber of their physical projects.</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Strategy</h3>
+                                    <p>Remove visual noise. Let massive, uncropped architectural photography drive the narrative through a minimalist, editorial lens.</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Outcome</h3>
+                                    <p>A cinematic portfolio that pre-qualifies ultra-high-net-worth clients before the first consultation.</p>
+                                </div>
+                            </div>
+                            <a href="https://interior-design-webite-aurelia.vercel.app/" target="_blank" class="btn-primary case-link fade-up">Experience Project</a>
+                        </div>
+                        <div class="case-visual">
+                            <div class="image-wrapper parallax-wrap">
+                                <img src="images/luxury_interior.png" alt="Aurelia Interiors Case Study" class="parallax-image">
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 02: Luxe Realty -->
+                <article class="case-study reverse">
+                    <div class="case-study-content">
+                        <div class="case-info">
+                            <div class="case-meta fade-up">02 &mdash; Real Estate</div>
+                            <h2 class="case-title fade-up">Luxe Realty</h2>
+                            <div class="case-details fade-up">
+                                <div class="detail-block">
+                                    <h3>Challenge</h3>
+                                    <p>Differentiating a boutique brokerage in a saturated luxury real estate market relying on generic property templates.</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Strategy</h3>
+                                    <p>Architect an immersive property viewing experience that feels like flipping through Architectural Digest.</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Outcome</h3>
+                                    <p>Elevated brand perception, resulting in exclusive listings and higher inquiry engagement from premium buyers.</p>
+                                </div>
+                            </div>
+                            <a href="https://real-estate-website-luxe-reality.vercel.app/" target="_blank" class="btn-primary case-link fade-up">Experience Project</a>
+                        </div>
+                        <div class="case-visual">
+                            <div class="image-wrapper parallax-wrap">
+                                <img src="images/luxury_real_estate.png" alt="Luxe Realty Case Study" class="parallax-image">
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 03: Forge Fitness -->
+                <article class="case-study">
+                    <div class="case-study-content">
+                        <div class="case-info">
+                            <div class="case-meta fade-up">03 &mdash; Performance Brand</div>
+                            <h2 class="case-title fade-up">Forge Fitness</h2>
+                            <div class="case-details fade-up">
+                                <div class="detail-block">
+                                    <h3>Challenge</h3>
+                                    <p>Transforming a high-end personal training facility's online presence into a conversion engine without feeling "salesy".</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Strategy</h3>
+                                    <p>A friction-free, high-performance funnel disguised as a premium lifestyle brand experience. Every interaction guides towards membership inquiry.</p>
+                                </div>
+                                <div class="detail-block">
+                                    <h3>Outcome</h3>
+                                    <p>A seamless lead generation platform that consistently converts anonymous traffic into qualified consultations.</p>
+                                </div>
+                            </div>
+                            <a href="https://gym-website-forge.vercel.app/" target="_blank" class="btn-primary case-link fade-up">Experience Project</a>
+                        </div>
+                        <div class="case-visual">
+                            <div class="image-wrapper parallax-wrap">
+                                <img src="images/luxury_fitness.png" alt="Forge Fitness Case Study" class="parallax-image">
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Studio Philosophy -->
+            <section class="philosophy" id="approach">
+                <div class="philosophy-container">
+                    <h2 class="philosophy-heading fade-up">We believe a website is not a digital brochure. It is your most powerful <span class="italic">business asset.</span></h2>
+                    
+                    <div class="manifesto-grid">
+                        <div class="manifesto-item fade-up">
+                            <div class="manifesto-num">01</div>
+                            <h3 class="manifesto-title">Strategic Positioning</h3>
+                            <p>Design without strategy is just decoration. We architect experiences that position you as the premium authority in your space, attracting clients who value excellence over price.</p>
+                        </div>
+                        <div class="manifesto-item fade-up">
+                            <div class="manifesto-num">02</div>
+                            <h3 class="manifesto-title">Visual Storytelling</h3>
+                            <p>We reject generic templates. Every pixel is crafted to communicate your unique value proposition, blending editorial aesthetics with immersive digital narratives.</p>
+                        </div>
+                        <div class="manifesto-item fade-up">
+                            <div class="manifesto-num">03</div>
+                            <h3 class="manifesto-title">Conversion Architecture</h3>
+                            <p>A beautiful website must still perform. We engineer frictionless user journeys designed to turn premium traffic into highly qualified business inquiries.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Metrics / Credibility -->
+            <section class="metrics">
+                <div class="metrics-grid">
+                    <div class="metric-item fade-up">
+                        <div class="metric-value">100<span class="metric-sym">%</span></div>
+                        <div class="metric-label">Bespoke<br>Experiences</div>
+                    </div>
+                    <div class="metric-item fade-up">
+                        <div class="metric-value">0<span class="metric-sym"></span></div>
+                        <div class="metric-label">Templates<br>Used</div>
+                    </div>
+                    <div class="metric-item fade-up">
+                        <div class="metric-value">High<span class="metric-sym"></span></div>
+                        <div class="metric-label">Conversion<br>Focus</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section class="contact" id="contact">
+                <div class="contact-content">
+                    <h2 class="contact-title fade-up">Let's build something <span class="italic">exceptional.</span></h2>
+                    <p class="contact-subtitle fade-up">Reserved for ambitious brands ready to elevate their digital presence.</p>
+                    <a href="https://www.instagram.com/studio.cortex/" target="_blank" class="contact-huge-link fade-up">
+                        <span class="link-text">Inquire</span>
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                    </a>
+                </div>
+                
+                <footer class="footer">
+                    <div class="footer-left">
+                        &copy; 2026 Cortex Studio
+                    </div>
+                    <div class="footer-right">
+                        <a href="https://www.instagram.com/studio.cortex/" target="_blank">Instagram</a>
+                    </div>
+                </footer>
+            </section>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
